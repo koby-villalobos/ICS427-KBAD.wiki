@@ -1,4 +1,4 @@
-### KBAD Password Manager
+# KBAD Password Manager
 
 The KBAD password manager provides an intuitive way for Google Chrome users to store their passwords. KBAD functions as a Chrome extension, which allows ease of access to your passwords.  Our app uses Google Authentication to authenticate users. This method ensures secure storage of a user's password.
 
@@ -8,7 +8,7 @@ The KBAD password manager provides an intuitive way for Google Chrome users to s
 * Adrian - auadrian@hawaii.edu
 * Davin - davinkt@hawaii.edu
 
-# User Guide
+### User Guide
 1. Download the release from our project homepage
 
 2. Once downloaded head to your extension manager  through settings on chrome
