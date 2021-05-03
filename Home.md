@@ -28,7 +28,7 @@ The KBAD password manager provides an intuitive way for Google Chrome users to s
 7. Once clicked, the application will be presented to you and once you press sign in, a Google Sign on will be presented to you, sign in as normal
 ![](https://github.com/koby-villalobos/ICS427-KBAD/blob/master/signin.png)
 ![](https://github.com/koby-villalobos/ICS427-KBAD/blob/master/google.png)
-8. Once you are signed in, you will be shown a simple interface to which you can enter your passwords and delete your passwords
+8. Once you are signed in, you will be shown a simple interface to which you can enter and delete your passwords
 ![](https://github.com/koby-villalobos/ICS427-KBAD/blob/master/ui.png)
 # DISCLAIMER
 KBAD is not responsible for any passwords that become exposed by the use of our application. This app has not been properly tested. By downloading and using our application, you assume all risks of data exposure. This application is simply meant for testing purposes.
