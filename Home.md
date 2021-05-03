@@ -17,7 +17,7 @@ The KBAD password manager provides an intuitive way for Google Chrome users to s
 ![](https://github.com/koby-villalobos/ICS427-KBAD/blob/master/manager.png)
 4. Once enabled click "Load Unpacked"
 
-5. Find the downloaded release in your file explorer and load it in
+5. Find the downloaded release in your file explorer and load the **BUILD** folder in
 
 
 6. Then go to your extensions in the top right-hand corner find the KBAD lock icon and click on it
